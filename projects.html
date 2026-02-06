@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>प्रकल्प | साईराज इंटरप्राईजेस - Nashik</title>
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Marathi Font -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Marathi:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+  body { font-family: 'Noto Sans Marathi', sans-serif; }
+</style>
+</head>
+
+<body class="bg-gray-100 text-gray-900 scroll-smooth">
+
+<!-- ================= TOP BAR ================= -->
+<div class="bg-black text-gray-200 text-sm">
+  <div class="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center">
+    <div class="flex gap-5">
+      <span><i class="fas fa-map-marker-alt text-yellow-400"></i> Nashik</span>
+      <span><i class="fas fa-clock text-yellow-400"></i> 24/7 Service</span>
+    </div>
+    <a href="tel:9921562395">
+      <i class="fas fa-phone"></i> +91 9921562395
+    </a>
+  </div>
+</div>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-yellow-400 sticky top-0 z-50 shadow-md h-16 relative">
+  <div class="max-w-7xl mx-auto px-4 h-full flex items-center justify-between">
+
+    <div class="absolute left-4 top-1/2 -translate-y-1/2">
+      <img src="assets/images/logo.jpg" class="h-20 md:h-28 object-contain">
+    </div>
+
+    <div class="w-40"></div>
+
+    <div class="hidden md:flex gap-8 font-bold text-sm">
+      <a href="index.html">मुख्य पृष्ठ</a>
+      <a href="about.html">आमच्याबद्दल</a>
+      <a href="services.html">सेवा</a>
+      <a href="projects.html">प्रकल्प</a>
+      <a href="products.html">उत्पादने</a>
+      <a href="team.html">टीम</a>
+      <a href="contact.html">संपर्क</a>
+    </div>
+
+    <a href="tel:9921562395"
+       class="bg-black text-yellow-400 px-4 py-2 rounded font-bold text-sm">
+      कॉल करा
+    </a>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="relative bg-cover bg-center overflow-hidden"
+style="background-image:url('assets/images/projects-bg.jpg');">
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative z-10 py-32 text-center text-white">
+
+    <!-- Animated Heading -->
+    <h1 class="text-4xl md:text-6xl font-black mb-4">
+      <span class="word">आमचे</span>
+      <span class="word">प्रकल्प</span>
+    </h1>
+
+    <!-- Animated Subtitle -->
+    <p class="text-lg text-gray-200">
+      <span class="word delay-1">प्रत्यक्ष</span>
+      <span class="word delay-2">कामाचे</span>
+      <span class="word delay-3">फोटो</span>
+    </p>
+
+  </div>
+</section>
+
+<!-- ===== SLIDE DOWN ANIMATION CSS ===== -->
+<style>
+.word{
+  display:inline-block;
+  opacity:0;
+  transform:translateY(-40px);
+  animation:slideDown 0.8s ease-out forwards;
+}
+
+/* Heading delays */
+.word:nth-child(1){ animation-delay:0.2s; }
+.word:nth-child(2){ animation-delay:0.4s; }
+
+/* Subtitle delays */
+.delay-1{ animation-delay:0.6s; }
+.delay-2{ animation-delay:0.8s; }
+.delay-3{ animation-delay:1s; }
+
+@keyframes slideDown{
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+</style>
+
+
+<!-- ================= PROJECTS GALLERY ================= -->
+<section class="py-24 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+
+      <!-- IMAGE 1 to 15 -->
+      <!-- Just images, clean gallery -->
+
+      <!-- ROW 1 -->
+      <div class="group overflow-hidden rounded-xl shadow-lg">
+        <img src="assets/images/projects/project-1.jpg" class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+      </div>
+      <div class="group overflow-hidden rounded-xl shadow-lg">
+        <img src="assets/images/projects/project-2.jpg" class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+      </div>
+      <div class="group overflow-hidden rounded-xl shadow-lg">
+        <img src="assets/images/projects/project-3.jpg" class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+      </div>
+      <div class="group overflow-hidden rounded-xl shadow-lg">
+        <img src="assets/images/projects/project-4.jpg" class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+      </div>
+
+      <!-- ROW 2 -->
+      <div class="group overflow-hidden rounded-xl shadow-lg">
+        <img src="assets/images/projects/project-5.jpg" class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+      </div>
+      <div class="group overflow-hidden rounded-xl shadow-lg">
+        <img src="assets/images/projects/project-6.jpg" class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+      </div>
+      <div class="group overflow-hidden rounded-xl shadow-lg">
+        <img src="assets/images/projects/project-7.jpg" class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+      </div>
+      <div class="group overflow-hidden rounded-xl shadow-lg">
+        <img src="assets/images/projects/project-8.jpg" class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+      </div>
+
+      <!-- ROW 3 -->
+      <div class="group overflow-hidden rounded-xl shadow-lg">
+        <img src="assets/images/projects/project-9.jpg" class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+      </div>
+      <div class="group overflow-hidden rounded-xl shadow-lg">
+        <img src="assets/images/projects/project-10.jpg" class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+      </div>
+      <div class="group overflow-hidden rounded-xl shadow-lg">
+        <img src="assets/images/projects/project-11.jpg" class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+      </div>
+      <div class="group overflow-hidden rounded-xl shadow-lg">
+        <img src="assets/images/projects/project-12.jpg" class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+      </div>
+
+      <!-- ROW 4 -->
+      <!-- ROW 4 -->
+<div class="group overflow-hidden rounded-xl shadow-lg">
+  <img src="assets/images/projects/project-13.jpg"
+       class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+</div>
+
+<div class="group overflow-hidden rounded-xl shadow-lg">
+  <img src="assets/images/projects/project-14.jpg"
+       class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+</div>
+
+<div class="group overflow-hidden rounded-xl shadow-lg">
+  <img src="assets/images/projects/project-15.jpg"
+       class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+</div>
+
+<div class="group overflow-hidden rounded-xl shadow-lg">
+  <!-- ✅ FIXED FILE NAME -->
+  <img src="assets/images/projects/project-16.jpg"
+       class="h-64 w-full object-cover group-hover:scale-110 transition duration-500">
+</div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-neutral-900 text-gray-400 pt-16 pb-8">
+
+  <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-12">
+
+    <!-- ================= BRAND ================= -->
+    <div>
+      <h3 class="text-yellow-400 text-2xl font-extrabold mb-4">
+        साईराज इंटरप्राईजेस
+      </h3>
+      <p class="text-sm leading-relaxed mb-4">
+        नाशिकमधील विश्वासार्ह रोड, सिव्हिल व
+        इन्फ्रास्ट्रक्चर कंत्राटदार.
+        30+ वर्षांचा अनुभव व दर्जेदार कामाची हमी.
+      </p>
+
+      <div class="flex gap-4 mt-4">
+        <a href="https://wa.me/919921562395" target="_blank"
+           class="w-10 h-10 flex items-center justify-center rounded-full bg-green-500 text-white hover:scale-110 transition">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:9921562395"
+           class="w-10 h-10 flex items-center justify-center rounded-full bg-yellow-400 text-black hover:scale-110 transition">
+          <i class="fas fa-phone"></i>
+        </a>
+        <a href="mailto:sairajenterprisesjcb@gmail.com"
+           class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-700 text-white hover:scale-110 transition">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- ================= SERVICES ================= -->
+    <div>
+      <h4 class="text-white font-bold text-lg mb-4">आमच्या सेवा</h4>
+      <ul class="space-y-3 text-sm">
+        <li>• रोड वर्क (WBM / RCC)</li>
+        <li>• JCB व हेवी मशिनरी भाडे</li>
+        <li>• अर्थवर्क व खोदकाम</li>
+        <li>• ड्रेनेज व गटार काम</li>
+        <li>• RMC काँक्रीट सप्लाय</li>
+      </ul>
+    </div>
+
+    <!-- ================= CONTACT ================= -->
+    <div>
+      <h4 class="text-white font-bold text-lg mb-4">संपर्क माहिती</h4>
+
+      <div class="space-y-4 text-sm">
+        <p class="flex items-start gap-3">
+          <i class="fas fa-phone text-yellow-400 mt-1"></i>
+          +91 99215 62395
+        </p>
+
+        <p class="flex items-start gap-3">
+          <i class="fas fa-envelope text-yellow-400 mt-1"></i>
+          sairajenterprisesjcb@gmail.com
+        </p>
+
+        <p class="flex items-start gap-3">
+          <i class="fas fa-map-marker-alt text-yellow-400 mt-1"></i>
+          At Post Vilholi,<br>
+          Tal & Dist Nashik,<br>
+          Maharashtra – 422010
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ================= BOTTOM BAR ================= -->
+  <div class="border-t border-gray-700 mt-12 pt-6 text-center text-sm text-gray-500">
+    © 2026 <span class="text-yellow-400 font-semibold">साईराज इंटरप्राईजेस</span>.
+    सर्व हक्क राखीव.
+  </div>
+
+</footer>

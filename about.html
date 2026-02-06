@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>आमच्याबद्दल | साईराज इंटरप्राईजेस - Nashik</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Marathi:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+  body { font-family: 'Noto Sans Marathi', sans-serif; }
+</style>
+</head>
+
+<body class="bg-gray-50 text-gray-900">
+
+<!-- TOP BAR -->
+<div class="bg-black text-gray-200 text-sm">
+  <div class="max-w-7xl mx-auto px-4 py-2 flex flex-col md:flex-row justify-between items-center gap-2">
+    <div class="flex gap-5">
+      <span><i class="fas fa-map-marker-alt text-yellow-400"></i> Nashik</span>
+      <span><i class="fas fa-clock text-yellow-400"></i> 24/7 Service</span>
+    </div>
+    <a href="tel:9921562395" class="hover:text-yellow-400">
+      <i class="fas fa-phone"></i> +91 9921562395
+    </a>
+  </div>
+</div>
+
+<nav class="bg-yellow-400 sticky top-0 z-50 shadow-md h-16 relative">
+  <div class="max-w-7xl mx-auto px-4 h-full flex items-center justify-between">
+
+    <!-- LOGO (ABSOLUTE – DOES NOT AFFECT NAVBAR HEIGHT) -->
+    <div class="absolute left-4 top-1/2 -translate-y-1/2">
+      <img src="assets/images/logo.jpg"
+           alt="साईराज इंटरप्राईजेस लोगो"
+           class="h-20 md:h-28 w-auto object-contain">
+    </div>
+
+    <!-- EMPTY SPACE TO BALANCE LOGO -->
+    <div class="w-40"></div>
+
+    <!-- MENU -->
+    <div class="hidden md:flex gap-8 font-bold text-black text-sm">
+      <a href="index.html" class="hover:underline">मुख्य पृष्ठ</a>
+      <a href="about.html" class="hover:underline">आमच्याबद्दल</a>
+      <a href="services.html" class="hover:underline">सेवा</a>
+      <a href="projects.html" class="hover:underline">प्रकल्प</a>
+      <a href="products.html" class="hover:underline">उत्पादने</a>
+      <a href="team.html" class="hover:underline">टीम</a>
+      <a href="contact.html" class="hover:underline">संपर्क</a>
+    </div>
+
+    <!-- CALL BUTTON -->
+    <a href="tel:9921562395"
+       class="bg-black text-yellow-400 px-4 py-2 rounded font-bold text-sm hover:bg-gray-800 transition">
+      कॉल करा
+    </a>
+
+  </div>
+</nav>
+
+<!-- ABOUT HERO -->
+<section class="relative bg-cover bg-center overflow-hidden"
+         style="background-image:url('assets/images/about-bg.jpg')">
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative z-10 text-center text-white py-32 px-4 max-w-5xl mx-auto">
+
+    <!-- Animated Heading -->
+    <h1 class="text-5xl md:text-6xl font-black mb-6">
+      <span class="word">आमच्याबद्दल</span>
+    </h1>
+
+    <!-- Animated Description -->
+    <p class="text-xl">
+      <span class="word delay-1">30+</span>
+      <span class="word delay-2">वर्षांचा</span>
+      <span class="word delay-3">विश्वास,</span>
+      <span class="word delay-4">दर्जेदार</span>
+      <span class="word delay-5">रोड</span>
+      <span class="word delay-6">व</span>
+      <span class="word delay-7">सिव्हिल</span>
+      <span class="word delay-8">वर्क,</span>
+      <span class="word delay-9">नाशिकमधील</span>
+      <span class="word delay-10">अग्रगण्य</span>
+      <span class="word delay-11">कंपनी</span>
+    </p>
+
+  </div>
+</section>
+
+<!-- ANIMATION STYLES -->
+<style>
+.word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(-40px);
+  animation: slideDown 0.8s ease-out forwards;
+}
+
+/* Stagger animation */
+.word:nth-child(1) { animation-delay: 0.1s; }
+.word:nth-child(2) { animation-delay: 0.2s; }
+.word:nth-child(3) { animation-delay: 0.3s; }
+.word:nth-child(4) { animation-delay: 0.4s; }
+.word:nth-child(5) { animation-delay: 0.5s; }
+.word:nth-child(6) { animation-delay: 0.6s; }
+.word:nth-child(7) { animation-delay: 0.7s; }
+.word:nth-child(8) { animation-delay: 0.8s; }
+.word:nth-child(9) { animation-delay: 0.9s; }
+.word:nth-child(10){ animation-delay: 1.0s; }
+.word:nth-child(11){ animation-delay: 1.1s; }
+
+.delay-1  { animation-delay: 0.3s; }
+.delay-2  { animation-delay: 0.4s; }
+.delay-3  { animation-delay: 0.5s; }
+.delay-4  { animation-delay: 0.6s; }
+.delay-5  { animation-delay: 0.7s; }
+.delay-6  { animation-delay: 0.8s; }
+.delay-7  { animation-delay: 0.9s; }
+.delay-8  { animation-delay: 1.0s; }
+.delay-9  { animation-delay: 1.1s; }
+.delay-10 { animation-delay: 1.2s; }
+.delay-11 { animation-delay: 1.3s; }
+
+@keyframes slideDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+
+
+<!-- ABOUT US -->
+<section class="py-24 bg-gradient-to-b from-white to-gray-50">
+  <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-14 items-center">
+
+    <!-- Image Block -->
+    <div class="relative">
+      <div class="h-[460px] rounded-2xl overflow-hidden shadow-2xl">
+        <img src="assets/images/experience.jpg"
+             alt="Sairaj Enterprises Work"
+             class="w-full h-full object-cover">
+      </div>
+
+      <!-- Experience Badge -->
+      <div class="absolute -bottom-6 -left-6 bg-yellow-400 text-black px-6 py-4 rounded-xl shadow-xl">
+        <h3 class="text-3xl font-extrabold">30+</h3>
+        <p class="text-sm font-bold">वर्षांचा अनुभव</p>
+      </div>
+    </div>
+
+    <!-- Content -->
+    <div>
+      <span class="text-yellow-500 font-bold tracking-widest uppercase text-sm">
+        About Company
+      </span>
+
+    <h2 class="text-3xl md:text-4xl font-extrabold text-black mt-3 mb-6 leading-tight">
+  साईराज इंटरप्राईजेस  
+  <span class="block text-yellow-500">विश्वासाचं नाव</span>
+</h2>
+
+
+      <p class="text-lg text-gray-700 mb-4">
+        <strong>साईराज इंटरप्राईजेस</strong> ही नाशिकमधील एक अग्रगण्य
+        सिव्हिल, रोड व इन्फ्रास्ट्रक्चर विकास कंपनी आहे.
+        आम्ही मागील <strong>30+ वर्षांपासून</strong> सरकारी तसेच खाजगी
+        प्रकल्प यशस्वीरित्या पूर्ण करत आहोत.
+      </p>
+
+      <p class="text-lg text-gray-700 mb-6">
+        रस्ते बांधकाम, काँक्रीट कामे, पायाभूत सुविधा विकास,
+        JCB व इतर यंत्रसामग्री भाडे सेवा यामध्ये आम्ही विशेष प्राविण्य मिळवले आहे.
+        आधुनिक तंत्रज्ञान, दर्जेदार साहित्य व अनुभवी मनुष्यबळ
+        हेच आमचे यशाचे गमक आहे.
+      </p>
+
+      <!-- Feature Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="flex items-start gap-4 bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+          <i class="fas fa-users-cog text-yellow-500 text-2xl"></i>
+          <p class="font-semibold text-gray-800">अनुभवी इंजिनिअर व कुशल टीम</p>
+        </div>
+
+        <div class="flex items-start gap-4 bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+          <i class="fas fa-truck-monster text-yellow-500 text-2xl"></i>
+          <p class="font-semibold text-gray-800">आधुनिक व प्रगत यंत्रसामग्री</p>
+        </div>
+
+        <div class="flex items-start gap-4 bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+          <i class="fas fa-clock text-yellow-500 text-2xl"></i>
+          <p class="font-semibold text-gray-800">वेळेत व नियोजनबद्ध प्रकल्प पूर्णता</p>
+        </div>
+
+        <div class="flex items-start gap-4 bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+          <i class="fas fa-shield-halved text-yellow-500 text-2xl"></i>
+          <p class="font-semibold text-gray-800">विश्वासार्ह व पारदर्शक सेवा</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="bg-gradient-to-r from-yellow-400 to-yellow-300 py-20">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+
+      <!-- Stat 1 -->
+      <div class="bg-white/90 backdrop-blur rounded-2xl p-8 shadow-lg hover:shadow-2xl transition">
+        <i class="fas fa-award text-4xl text-yellow-500 mb-4"></i>
+        <h3 class="text-3xl md:text-4xl font-extrabold text-black">30+</h3>
+        <p class="mt-2 font-semibold text-gray-700">वर्षांचा अनुभव</p>
+      </div>
+
+      <!-- Stat 2 -->
+      <div class="bg-white/90 backdrop-blur rounded-2xl p-8 shadow-lg hover:shadow-2xl transition">
+        <i class="fas fa-road text-4xl text-yellow-500 mb-4"></i>
+        <h3 class="text-3xl md:text-4xl font-extrabold text-black">500+</h3>
+        <p class="mt-2 font-semibold text-gray-700">यशस्वी प्रकल्प</p>
+      </div>
+
+      <!-- Stat 3 -->
+      <div class="bg-white/90 backdrop-blur rounded-2xl p-8 shadow-lg hover:shadow-2xl transition">
+        <i class="fas fa-truck-monster text-4xl text-yellow-500 mb-4"></i>
+        <h3 class="text-3xl md:text-4xl font-extrabold text-black">50+</h3>
+        <p class="mt-2 font-semibold text-gray-700">आधुनिक मशिनरी</p>
+      </div>
+
+      <!-- Stat 4 -->
+      <div class="bg-white/90 backdrop-blur rounded-2xl p-8 shadow-lg hover:shadow-2xl transition">
+        <i class="fas fa-headset text-4xl text-yellow-500 mb-4"></i>
+        <h3 class="text-3xl md:text-4xl font-extrabold text-black">24/7</h3>
+        <p class="mt-2 font-semibold text-gray-700">सेवा उपलब्ध</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- WHY CHOOSE US -->
+<section class="py-24 bg-gradient-to-b from-gray-100 to-white">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+
+    <span class="text-yellow-500 font-bold uppercase tracking-wider text-sm">
+      Our Strengths
+    </span>
+
+    <h2 class="text-4xl md:text-5xl font-extrabold mb-14 mt-3">
+      आम्हालाच का निवडावे?
+    </h2>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+      <!-- Quality -->
+      <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <i class="fas fa-medal text-4xl text-yellow-400 mb-5"></i>
+        <h3 class="font-bold text-xl mb-3">उच्च दर्जा व गुणवत्ता</h3>
+        <p class="text-gray-700 leading-relaxed">
+          दर्जेदार साहित्य, आधुनिक तंत्रज्ञान व काटेकोर तपासणी प्रक्रियेमुळे
+          प्रत्येक प्रकल्प मजबूत, सुरक्षित व दीर्घकाळ टिकणारा असतो.
+        </p>
+      </div>
+
+      <!-- Team -->
+      <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <i class="fas fa-users-cog text-4xl text-yellow-400 mb-5"></i>
+        <h3 class="font-bold text-xl mb-3">अनुभवी व कुशल टीम</h3>
+        <p class="text-gray-700 leading-relaxed">
+          अनुभवी सिव्हिल इंजिनिअर, प्रशिक्षित ऑपरेटर्स आणि समर्पित
+          कामगारांच्या टीममुळे काम अचूकतेने पूर्ण होते.
+        </p>
+      </div>
+
+      <!-- Timely Delivery -->
+      <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <i class="fas fa-clock text-4xl text-yellow-400 mb-5"></i>
+        <h3 class="font-bold text-xl mb-3">वेळेवर प्रकल्प पूर्णता</h3>
+        <p class="text-gray-700 leading-relaxed">
+          नियोजनबद्ध कामपद्धतीमुळे प्रकल्प वेळेत व ठरलेल्या
+          बजेटमध्ये पूर्ण करण्याची आमची ठाम बांधिलकी आहे.
+        </p>
+      </div>
+
+      <!-- Machinery -->
+      <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <i class="fas fa-truck-monster text-4xl text-yellow-400 mb-5"></i>
+        <h3 class="font-bold text-xl mb-3">आधुनिक यंत्रसामग्री</h3>
+        <p class="text-gray-700 leading-relaxed">
+          JCB, रोलर, ट्रॅक्टर व इतर अत्याधुनिक मशिनरीमुळे
+          काम जलद, सुरक्षित व कार्यक्षम होते.
+        </p>
+      </div>
+
+      <!-- Trust -->
+      <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <i class="fas fa-handshake text-4xl text-yellow-400 mb-5"></i>
+        <h3 class="font-bold text-xl mb-3">विश्वासार्ह व पारदर्शक सेवा</h3>
+        <p class="text-gray-700 leading-relaxed">
+          प्रामाणिक व्यवहार, स्पष्ट कम्युनिकेशन आणि दीर्घकालीन
+          नातेसंबंध ही आमची खरी ओळख आहे.
+        </p>
+      </div>
+
+      <!-- Support -->
+      <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <i class="fas fa-headset text-4xl text-yellow-400 mb-5"></i>
+        <h3 class="font-bold text-xl mb-3">24/7 सपोर्ट व सेवा</h3>
+        <p class="text-gray-700 leading-relaxed">
+          कोणत्याही वेळी उपलब्ध असलेली आमची टीम
+          प्रकल्पादरम्यान आवश्यक ते सर्व सहकार्य पुरवते.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- MISSION & VISION -->
+<section class="py-24 bg-gradient-to-b from-white to-gray-50">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <span class="text-yellow-500 font-bold uppercase tracking-wider text-sm">
+        Our Purpose
+      </span>
+      <h2 class="text-4xl md:text-5xl font-extrabold mt-3">
+        आमचे ध्येय & दृष्टी
+      </h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-14">
+
+      <!-- MISSION -->
+      <div class="relative bg-white p-10 rounded-2xl shadow-xl hover:shadow-2xl transition">
+        <!-- Accent Bar -->
+        <span class="absolute top-0 left-0 w-full h-1 bg-yellow-400 rounded-t-2xl"></span>
+
+        <div class="flex items-center gap-5 mb-6">
+          <div class="w-14 h-14 flex items-center justify-center rounded-full bg-yellow-100">
+            <i class="fas fa-bullseye text-yellow-500 text-2xl"></i>
+          </div>
+          <h3 class="text-3xl font-extrabold">आमचे ध्येय</h3>
+        </div>
+
+        <p class="text-gray-700 leading-relaxed text-lg mb-6">
+          दर्जेदार, टिकाऊ आणि सुरक्षित रोड व सिव्हिल वर्क प्रदान करून
+          ग्राहकांचा <strong>पूर्ण विश्वास व समाधान</strong> मिळवणे
+          हे आमचे मुख्य ध्येय आहे.
+        </p>
+
+        <p class="text-gray-700 leading-relaxed text-lg mb-6">
+          आधुनिक तंत्रज्ञान, उच्च दर्जाचे साहित्य, अनुभवी मनुष्यबळ
+          आणि काटेकोर नियोजन यांच्या साहाय्याने
+          प्रत्येक प्रकल्प वेळेत व उत्कृष्ट दर्जात पूर्ण करणे
+          ही आमची कार्यपद्धती आहे.
+        </p>
+
+        <ul class="space-y-2 text-gray-700 font-medium">
+          <li>✔ गुणवत्ता व सुरक्षिततेला सर्वोच्च प्राधान्य</li>
+          <li>✔ वेळेवर व नियोजनबद्ध प्रकल्प अंमलबजावणी</li>
+          <li>✔ ग्राहक-केंद्रित आणि पारदर्शक सेवा</li>
+        </ul>
+      </div>
+
+      <!-- VISION -->
+      <div class="relative bg-white p-10 rounded-2xl shadow-xl hover:shadow-2xl transition">
+        <!-- Accent Bar -->
+        <span class="absolute top-0 left-0 w-full h-1 bg-yellow-400 rounded-t-2xl"></span>
+
+        <div class="flex items-center gap-5 mb-6">
+          <div class="w-14 h-14 flex items-center justify-center rounded-full bg-yellow-100">
+            <i class="fas fa-eye text-yellow-500 text-2xl"></i>
+          </div>
+          <h3 class="text-3xl font-extrabold">आमची दृष्टी</h3>
+        </div>
+
+        <p class="text-gray-700 leading-relaxed text-lg mb-6">
+          गुणवत्ता, विश्वासार्हता आणि सातत्यपूर्ण प्रगती यांच्या जोरावर
+          <strong>महाराष्ट्रातील अग्रगण्य रोड व सिव्हिल वर्क कंपनी</strong>
+          म्हणून स्वतःची ओळख निर्माण करणे ही आमची दृष्टी आहे.
+        </p>
+
+        <p class="text-gray-700 leading-relaxed text-lg mb-6">
+          नवीन व प्रगत तंत्रज्ञान स्वीकारून, पर्यावरणपूरक कामपद्धती
+          अंगीकारून आणि सामाजिक जबाबदारी जपत
+          पायाभूत सुविधा विकासात योगदान देणे
+          हे आमचे दीर्घकालीन उद्दिष्ट आहे.
+        </p>
+
+        <ul class="space-y-2 text-gray-700 font-medium">
+          <li>✔ आधुनिक व शाश्वत बांधकाम पद्धती</li>
+          <li>✔ सरकारी व खाजगी क्षेत्रात नेतृत्व</li>
+          <li>✔ दीर्घकालीन विश्वास व मजबूत भागीदारी</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ================= FOOTER ================= -->
+<footer class="bg-neutral-900 text-gray-400 pt-16 pb-8">
+
+  <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-12">
+
+    <!-- ================= BRAND ================= -->
+    <div>
+      <h3 class="text-yellow-400 text-2xl font-extrabold mb-4">
+        साईराज इंटरप्राईजेस
+      </h3>
+      <p class="text-sm leading-relaxed mb-4">
+        नाशिकमधील विश्वासार्ह रोड, सिव्हिल व
+        इन्फ्रास्ट्रक्चर कंत्राटदार.
+        30+ वर्षांचा अनुभव व दर्जेदार कामाची हमी.
+      </p>
+
+      <div class="flex gap-4 mt-4">
+        <a href="https://wa.me/919921562395" target="_blank"
+           class="w-10 h-10 flex items-center justify-center rounded-full bg-green-500 text-white hover:scale-110 transition">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:9921562395"
+           class="w-10 h-10 flex items-center justify-center rounded-full bg-yellow-400 text-black hover:scale-110 transition">
+          <i class="fas fa-phone"></i>
+        </a>
+        <a href="mailto:sairajenterprisesjcb@gmail.com"
+           class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-700 text-white hover:scale-110 transition">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- ================= SERVICES ================= -->
+    <div>
+      <h4 class="text-white font-bold text-lg mb-4">आमच्या सेवा</h4>
+      <ul class="space-y-3 text-sm">
+        <li>• रोड वर्क (WBM / RCC)</li>
+        <li>• JCB व हेवी मशिनरी भाडे</li>
+        <li>• अर्थवर्क व खोदकाम</li>
+        <li>• ड्रेनेज व गटार काम</li>
+        <li>• RMC काँक्रीट सप्लाय</li>
+      </ul>
+    </div>
+
+    <!-- ================= CONTACT ================= -->
+    <div>
+      <h4 class="text-white font-bold text-lg mb-4">संपर्क माहिती</h4>
+
+      <div class="space-y-4 text-sm">
+        <p class="flex items-start gap-3">
+          <i class="fas fa-phone text-yellow-400 mt-1"></i>
+          +91 99215 62395
+        </p>
+
+        <p class="flex items-start gap-3">
+          <i class="fas fa-envelope text-yellow-400 mt-1"></i>
+          sairajenterprisesjcb@gmail.com
+        </p>
+
+        <p class="flex items-start gap-3">
+          <i class="fas fa-map-marker-alt text-yellow-400 mt-1"></i>
+          At Post Vilholi,<br>
+          Tal & Dist Nashik,<br>
+          Maharashtra – 422010
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ================= BOTTOM BAR ================= -->
+  <div class="border-t border-gray-700 mt-12 pt-6 text-center text-sm text-gray-500">
+    © 2026 <span class="text-yellow-400 font-semibold">साईराज इंटरप्राईजेस</span>.
+    सर्व हक्क राखीव.
+  </div>
+
+</footer>

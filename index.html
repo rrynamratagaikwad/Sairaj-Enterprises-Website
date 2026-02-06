@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sairaj Enterprises | साईराज इंटरप्राईजेस - Nashik</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Marathi Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Marathi:wght@400;700;900&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Noto Sans Marathi', sans-serif; }
+
+    /* ================= HERO SLIDER ================= */
+    .hero-slider { position: relative; }
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transition: opacity 1.2s ease-in-out;
+    }
+    .hero-slide.active { opacity: 1; }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, rgba(0,0,0,.85), rgba(0,0,0,.65));
+    }
+
+    /* ================= ANIMATIONS ================= */
+    .word {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(-30px);
+      animation: slideDown 0.7s ease forwards;
+    }
+    .fade-up {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 1s ease forwards;
+      animation-delay: 1.2s;
+    }
+    @keyframes slideDown {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body class="bg-gray-100 text-gray-900 scroll-smooth">
+  
+
+<!-- ================= TOP BAR ================= -->
+<div class="bg-black text-gray-200 text-sm">
+  <div class="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center">
+    <div class="flex gap-5">
+      <span><i class="fas fa-map-marker-alt text-yellow-400"></i> Nashik</span>
+      <span><i class="fas fa-clock text-yellow-400"></i> 24/7 Service</span>
+    </div>
+    <a href="tel:9921562395">
+      <i class="fas fa-phone"></i> +91 9921562395
+    </a>
+  </div>
+</div>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-yellow-400 sticky top-0 z-50 shadow-md h-16 relative">
+  <div class="max-w-7xl mx-auto px-4 h-full flex items-center justify-between">
+
+    <div class="absolute left-4 top-1/2 -translate-y-1/2">
+      <img src="assets/images/logo.jpg" class="h-20 md:h-28 object-contain">
+    </div>
+
+    <div class="w-40"></div>
+
+    <div class="hidden md:flex gap-8 font-bold text-sm">
+      <a href="index.html">मुख्य पृष्ठ</a>
+      <a href="about.html">आमच्याबद्दल</a>
+      <a href="services.html">सेवा</a>
+      <a href="projects.html">प्रकल्प</a>
+      <a href="products.html">उत्पादने</a>
+      <a href="team.html">टीम</a>
+      <a href="contact.html">संपर्क</a>
+    </div>
+
+    <a href="tel:9921562395"
+       class="bg-black text-yellow-400 px-4 py-2 rounded font-bold text-sm">
+      कॉल करा
+    </a>
+  </div>
+</nav>
+
+<!-- ================= HERO SLIDER ================= -->
+<section id="home" class="hero-slider min-h-[85vh] flex items-center text-white overflow-hidden relative">
+
+  <!-- Slides -->
+  <div class="hero-slide active" style="background-image:url('assets/hero/slide1.jpg')"></div>
+  <div class="hero-slide" style="background-image:url('assets/hero/slide2.jpg')"></div>
+  <div class="hero-slide" style="background-image:url('assets/hero/slide3.jpg')"></div>
+
+  <div class="hero-overlay absolute inset-0 bg-black/05"></div>
+
+
+
+  <!-- Content -->
+  <div class="relative z-10 max-w-7xl mx-auto px-4 text-center">
+
+    <!-- Heading -->
+    <h2 class="text-4xl md:text-6xl font-black mb-6">
+      <span class="word">JCB</span>
+      <span class="word"> | </span>
+      <span class="word">रोड</span>
+      <span class="word"> | </span>
+      <span class="word">सिव्हिल</span>
+      <span class="word">वर्क</span>
+      <span class="word">एक्सपर्ट</span>
+    </h2>
+
+    <!-- Sentence -->
+    <p class="text-xl mb-10 text-gray-200 slide-down">
+      नाशिकमधील विश्वासार्ह रोड व सिव्हिल कंत्राटदार
+    </p>
+
+    <!-- Buttons -->
+    <div class="flex flex-col md:flex-row justify-center gap-4 fade-up">
+      <a href="#services" class="bg-yellow-400 text-black px-8 py-3 rounded font-bold">
+        आमच्या सेवा
+      </a>
+      <a href="#contact" class="border-2 border-yellow-400 px-8 py-3 rounded font-bold">
+        संपर्क करा
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= HERO ANIMATIONS ================= -->
+<style>
+  /* Slide background */
+  .hero-slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+  }
+  .hero-slide.active {
+    opacity: 1;
+  }
+
+  /* Word animation */
+  .word {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(-40px);
+    animation: slideDownWord 0.7s ease forwards;
+  }
+
+  .word:nth-child(1) { animation-delay: 0.1s; }
+  .word:nth-child(2) { animation-delay: 0.2s; }
+  .word:nth-child(3) { animation-delay: 0.3s; }
+  .word:nth-child(4) { animation-delay: 0.4s; }
+  .word:nth-child(5) { animation-delay: 0.5s; }
+  .word:nth-child(6) { animation-delay: 0.6s; }
+  .word:nth-child(7) { animation-delay: 0.7s; }
+
+  @keyframes slideDownWord {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Sentence animation */
+  .slide-down {
+    opacity: 0;
+    transform: translateY(-30px);
+    animation: slideDownText 0.9s ease-out forwards;
+    animation-delay: 1s;
+  }
+
+  @keyframes slideDownText {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Buttons fade-up */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 0.9s ease forwards;
+    animation-delay: 1.4s;
+  }
+
+  @keyframes fadeUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>
+
+<!-- ================= STATS ================= -->
+<section class="bg-black text-white py-14">
+  <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-8 text-center">
+    <div>
+      <h3 class="text-4xl font-black text-yellow-400">30+</h3>
+      <p>वर्षांचा अनुभव</p>
+    </div>
+    <div>
+      <h3 class="text-4xl font-black text-yellow-400">150+</h3>
+      <p>पूर्ण प्रकल्प</p>
+    </div>
+    <div>
+      <h3 class="text-4xl font-black text-yellow-400">100%</h3>
+      <p>ग्राहक समाधान</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="py-24 bg-gray-50 relative overflow-hidden">
+
+  <!-- subtle background pattern -->
+  <div class="absolute inset-0 bg-gradient-to-br from-yellow-50 to-transparent"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-14 items-center">
+
+    <!-- IMAGE BLOCK -->
+    <div class="relative group overflow-hidden rounded-2xl shadow-xl">
+      <img 
+        src="assets/images/about-bg.jpg" 
+        alt="Sairaj Enterprises About"
+        class="w-full h-[450px] object-cover transition-transform duration-700 group-hover:scale-110"
+      >
+
+      <!-- Floating badge -->
+      <div class="absolute top-6 left-6 bg-yellow-400 text-black px-5 py-3 rounded-xl shadow-lg">
+        <h4 class="text-2xl font-black">30+</h4>
+        <p class="text-sm font-semibold">वर्षांचा अनुभव</p>
+      </div>
+
+      <!-- Hover overlay -->
+      <div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-500">
+        <p class="text-white text-xl font-bold text-center px-6">
+          विश्वास • गुणवत्ता • वेळेवर काम
+        </p>
+      </div>
+    </div>
+
+    <!-- CONTENT BLOCK -->
+    <div class="space-y-6">
+      <h2 class="text-4xl md:text-5xl font-black text-gray-900">
+        आमच्याबद्दल
+      </h2>
+
+      <p class="text-lg text-gray-700 leading-relaxed">
+        <span class="font-bold text-yellow-500">साईराज इंटरप्राईजेस</span> ही नाशिकमधील
+        एक विश्वासार्ह आणि अनुभवी <strong>रोड व सिव्हिल वर्क कंत्राटदार कंपनी</strong> आहे.
+        मागील तीन दशकांपासून आम्ही दर्जेदार व टिकाऊ कामासाठी ओळखले जातो.
+      </p>
+
+      <p class="text-lg text-gray-700 leading-relaxed">
+        आमच्याकडे <strong>30+ वर्षांचा अनुभव</strong>, कुशल अभियंते,
+        प्रशिक्षित कामगार आणि आधुनिक मशीनरी आहे.
+        त्यामुळे आम्ही लहान ते मोठे सर्व प्रकल्प
+        <span class="font-semibold">वेळेत, सुरक्षित आणि उच्च दर्जाने</span> पूर्ण करतो.
+      </p>
+
+      <p class="text-lg text-gray-700 leading-relaxed">
+        आमच्या प्रमुख सेवा –
+        <span class="font-semibold">
+          रोड कंत्राट, WBM रोड वर्क, काँक्रीट वर्क,
+          JCB भाडे सेवा व इतर सिव्हिल प्रकल्प
+        </span>
+        – सरकारी तसेच खाजगी क्षेत्रासाठी दिल्या जातात.
+      </p>
+
+      <!-- HIGHLIGHT POINTS -->
+      <div class="grid sm:grid-cols-2 gap-4 pt-4">
+        <div class="flex items-start gap-3">
+          <i class="fas fa-check-circle text-yellow-500 text-xl mt-1"></i>
+          <p class="text-gray-700">150+ यशस्वी प्रकल्प पूर्ण</p>
+        </div>
+
+        <div class="flex items-start gap-3">
+          <i class="fas fa-check-circle text-yellow-500 text-xl mt-1"></i>
+          <p class="text-gray-700">सरकारी व खाजगी कामाचा अनुभव</p>
+        </div>
+
+        <div class="flex items-start gap-3">
+          <i class="fas fa-check-circle text-yellow-500 text-xl mt-1"></i>
+          <p class="text-gray-700">आधुनिक मशीनरी व तंत्रज्ञान</p>
+        </div>
+
+        <div class="flex items-start gap-3">
+          <i class="fas fa-check-circle text-yellow-500 text-xl mt-1"></i>
+          <p class="text-gray-700">100% ग्राहक समाधान</p>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="pt-6">
+        <a href="#contact" class="inline-block bg-black text-yellow-400 px-8 py-3 rounded-lg font-bold hover:bg-gray-900 transition">
+          आमच्याशी संपर्क साधा
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+<section id="services" class="relative py-24 bg-gray-100 overflow-hidden">
+
+  <!-- Background pattern -->
+  <div class="absolute inset-0 bg-gradient-to-br from-yellow-400/10 via-transparent to-black/5"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-black mb-4">आमच्या सेवा</h2>
+      <p class="text-lg text-gray-700">
+        दर्जेदार, विश्वासार्ह व वेळेत पूर्ण होणारी कन्स्ट्रक्शन सोल्युशन्स
+      </p>
+    </div>
+
+    <!-- Services Grid -->
+    <div class="grid gap-10 md:grid-cols-3">
+
+      <!-- Service 1 -->
+      <div class="group bg-black text-white p-10 rounded-2xl shadow-xl hover:-translate-y-2 transition duration-500">
+        <i class="fas fa-road text-yellow-400 text-5xl mb-6"></i>
+        <h3 class="text-2xl font-bold mb-3">WBM / डांबरी रोड वर्क</h3>
+        <p class="text-gray-300 text-sm leading-relaxed">
+          गाव, शहर व औद्योगिक भागांसाठी मजबूत व टिकाऊ WBM आणि डांबरी रस्ते बांधकाम.
+        </p>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="group bg-yellow-400 text-black p-10 rounded-2xl shadow-xl hover:-translate-y-2 transition duration-500">
+        <i class="fas fa-layer-group text-5xl mb-6"></i>
+        <h3 class="text-2xl font-bold mb-3">काँक्रीट व सिव्हिल वर्क</h3>
+        <p class="text-black/80 text-sm leading-relaxed">
+          RCC कामे, ड्रेनेज लाईन, कंपाउंड वॉल, फाउंडेशन आणि इतर सिव्हिल प्रोजेक्ट्स.
+        </p>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="group bg-black text-white p-10 rounded-2xl shadow-xl hover:-translate-y-2 transition duration-500">
+        <i class="fas fa-truck-monster text-yellow-400 text-5xl mb-6"></i>
+        <h3 class="text-2xl font-bold mb-3">JCB व हेवी मशीनरी भाडे</h3>
+        <p class="text-gray-300 text-sm leading-relaxed">
+          JCB, ट्रॅक्टर, ट्रॉली व इतर हेवी मशीनरी अनुभवी ऑपरेटरसह उपलब्ध.
+        </p>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="group bg-white p-10 rounded-2xl shadow-xl hover:-translate-y-2 transition duration-500">
+        <i class="fas fa-water text-yellow-500 text-5xl mb-6"></i>
+        <h3 class="text-2xl font-bold mb-3">ड्रेनेज व पाईपलाईन वर्क</h3>
+        <p class="text-gray-700 text-sm leading-relaxed">
+          पावसाचे पाणी, सांडपाणी ड्रेनेज लाईन व अंडरग्राउंड पाईपलाईन कामे.
+        </p>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="group bg-white p-10 rounded-2xl shadow-xl hover:-translate-y-2 transition duration-500">
+        <i class="fas fa-mountain text-yellow-500 text-5xl mb-6"></i>
+        <h3 class="text-2xl font-bold mb-3">मुरूम / माती भरणी</h3>
+        <p class="text-gray-700 text-sm leading-relaxed">
+          प्लॉट लेव्हलिंग, मुरूम, माती व सॉईल फिलिंग कामे अचूक लेव्हलिंगसह.
+        </p>
+      </div>
+
+      <!-- Service 6 -->
+      <div class="group bg-black text-white p-10 rounded-2xl shadow-xl hover:-translate-y-2 transition duration-500">
+        <i class="fas fa-helmet-safety text-yellow-400 text-5xl mb-6"></i>
+        <h3 class="text-2xl font-bold mb-3">सरकारी व खाजगी प्रकल्प</h3>
+        <p class="text-gray-300 text-sm leading-relaxed">
+          ग्रामपंचायत, नगरपालिका तसेच खाजगी कंत्राटी कामांचा मोठा अनुभव.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="relative py-24 bg-gray-100 overflow-hidden">
+
+  <!-- Background accent -->
+  <div class="absolute inset-0 bg-gradient-to-tr from-yellow-400/10 via-transparent to-black/5"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-black mb-4">संपर्क साधा</h2>
+      <p class="text-lg text-gray-700">
+        आपल्या प्रोजेक्टसाठी आजच आमच्याशी संपर्क करा
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+
+      <!-- Contact Info -->
+      <div class="space-y-8">
+
+        <div class="flex items-start gap-5 bg-white p-6 rounded-2xl shadow">
+          <div class="bg-yellow-400 text-black p-4 rounded-full">
+            <i class="fas fa-phone text-xl"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-lg">फोन</h4>
+            <p class="text-gray-700">+91 9921562395</p>
+            <a href="tel:9921562395" class="text-yellow-500 font-semibold">
+              कॉल करा →
+            </a>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-5 bg-white p-6 rounded-2xl shadow">
+          <div class="bg-yellow-400 text-black p-4 rounded-full">
+            <i class="fas fa-map-marker-alt text-xl"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-lg">पत्ता</h4>
+            <p class="text-gray-700">
+              At.Post.Tal,Dist.Nashik, Maharashtra
+            </p>
+          </div>
+        </div>
+         <!-- Email Card -->
+        <div class="bg-white rounded-2xl p-6 shadow hover:shadow-lg transition">
+          <i class="fas fa-envelope text-yellow-500 text-2xl mb-3"></i>
+          <h4 class="font-bold mb-1">ई-मेल</h4>
+          <a href="mailto:sairajenterprisesjcb@gmail.com" class="hover:text-yellow-500 break-all">
+           sairajenterprisesjcb@gmail.com
+          </a>
+          <p class="text-sm text-gray-500 mt-1">24 तासांत प्रतिसाद</p>
+        </div>
+
+
+      </div>
+
+      <!-- STATIC FORM (NO BACKEND) -->
+    <div class="bg-white p-8 rounded-xl shadow-lg space-y-4">
+      <h3 class="text-2xl font-black mb-2">कामाबद्दल माहिती</h3>
+      <p class="text-gray-600 text-sm mb-4">
+        खालील माहिती WhatsApp वर पाठवण्यासाठी वापरा
+      </p>
+
+      <input type="text" class="w-full p-3 border rounded"
+             placeholder="तुमचं नाव">
+
+      <input type="tel" class="w-full p-3 border rounded"
+             placeholder="मोबाईल नंबर">
+
+      <textarea class="w-full p-3 border rounded" rows="4"
+                placeholder="कामाचा तपशील"></textarea>
+
+      <a href="https://wa.me/919921562395" target="_blank"
+         class="block text-center bg-black text-yellow-400 py-3 font-bold rounded hover:bg-gray-800 transition">
+        WhatsApp वर मेसेज पाठवा
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-neutral-900 text-gray-400 pt-16 pb-8">
+
+  <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-12">
+
+    <!-- ================= BRAND ================= -->
+    <div>
+      <h3 class="text-yellow-400 text-2xl font-extrabold mb-4">
+        साईराज इंटरप्राईजेस
+      </h3>
+      <p class="text-sm leading-relaxed mb-4">
+        नाशिकमधील विश्वासार्ह रोड, सिव्हिल व
+        इन्फ्रास्ट्रक्चर कंत्राटदार.
+        30+ वर्षांचा अनुभव व दर्जेदार कामाची हमी.
+      </p>
+
+      <div class="flex gap-4 mt-4">
+        <a href="https://wa.me/919921562395" target="_blank"
+           class="w-10 h-10 flex items-center justify-center rounded-full bg-green-500 text-white hover:scale-110 transition">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:9921562395"
+           class="w-10 h-10 flex items-center justify-center rounded-full bg-yellow-400 text-black hover:scale-110 transition">
+          <i class="fas fa-phone"></i>
+        </a>
+        <a href="mailto:sairajenterprisesjcb@gmail.com"
+           class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-700 text-white hover:scale-110 transition">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- ================= SERVICES ================= -->
+    <div>
+      <h4 class="text-white font-bold text-lg mb-4">आमच्या सेवा</h4>
+      <ul class="space-y-3 text-sm">
+        <li>• रोड वर्क (WBM / RCC)</li>
+        <li>• JCB व हेवी मशिनरी भाडे</li>
+        <li>• अर्थवर्क व खोदकाम</li>
+        <li>• ड्रेनेज व गटार काम</li>
+        <li>• RMC काँक्रीट सप्लाय</li>
+      </ul>
+    </div>
+
+    <!-- ================= CONTACT ================= -->
+    <div>
+      <h4 class="text-white font-bold text-lg mb-4">संपर्क माहिती</h4>
+
+      <div class="space-y-4 text-sm">
+        <p class="flex items-start gap-3">
+          <i class="fas fa-phone text-yellow-400 mt-1"></i>
+          +91 99215 62395
+        </p>
+
+        <p class="flex items-start gap-3">
+          <i class="fas fa-envelope text-yellow-400 mt-1"></i>
+          sairajenterprisesjcb@gmail.com
+        </p>
+
+        <p class="flex items-start gap-3">
+          <i class="fas fa-map-marker-alt text-yellow-400 mt-1"></i>
+          At Post Vilholi,<br>
+          Tal & Dist Nashik,<br>
+          Maharashtra – 422010
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ================= BOTTOM BAR ================= -->
+  <div class="border-t border-gray-700 mt-12 pt-6 text-center text-sm text-gray-500">
+    © 2026 <span class="text-yellow-400 font-semibold">साईराज इंटरप्राईजेस</span>.
+    सर्व हक्क राखीव.
+  </div>
+
+</footer>
+
+
+<!-- ================= SLIDER SCRIPT ================= -->
+<script>
+  const slides = document.querySelectorAll('.hero-slide');
+  let current = 0;
+  setInterval(() => {
+    slides[current].classList.remove('active');
+    current = (current + 1) % slides.length;
+    slides[current].classList.add('active');
+  }, 4000);
+</script>
+
+</body>
+</html>
